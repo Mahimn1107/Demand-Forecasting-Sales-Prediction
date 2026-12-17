@@ -1,0 +1,15 @@
+
+# Dataset files (large raw datasets)
+Dataset/
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
